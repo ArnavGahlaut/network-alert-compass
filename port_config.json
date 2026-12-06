@@ -1,0 +1,485 @@
+{
+  "80": {
+    "service": "HTTP",
+    "risk": "medium",
+    "description": "Hypertext Transfer Protocol",
+    "enabled": true,
+    "category": "web"
+  },
+  "443": {
+    "service": "HTTPS",
+    "risk": "low",
+    "description": "HTTP Secure",
+    "enabled": true,
+    "category": "web"
+  },
+  "8080": {
+    "service": "HTTP Alt",
+    "risk": "medium",
+    "description": "HTTP Alternate Port",
+    "enabled": true,
+    "category": "web"
+  },
+  "8443": {
+    "service": "HTTPS Alt",
+    "risk": "low",
+    "description": "HTTPS Alternate",
+    "enabled": true,
+    "category": "web"
+  },
+  "8000": {
+    "service": "HTTP Dev",
+    "risk": "medium",
+    "description": "Development Server",
+    "enabled": true,
+    "category": "web"
+  },
+  "3000": {
+    "service": "Grafana",
+    "risk": "medium",
+    "description": "Grafana Dashboard",
+    "enabled": true,
+    "category": "monitoring"
+  },
+  "5000": {
+    "service": "Flask",
+    "risk": "medium",
+    "description": "Flask Dev Server",
+    "enabled": true,
+    "category": "web"
+  },
+  "20": {
+    "service": "FTP Data",
+    "risk": "high",
+    "description": "FTP Data Transfer",
+    "enabled": true,
+    "category": "file"
+  },
+  "21": {
+    "service": "FTP",
+    "risk": "high",
+    "description": "File Transfer Protocol (unencrypted)",
+    "enabled": true,
+    "category": "file"
+  },
+  "22": {
+    "service": "SSH/SFTP",
+    "risk": "low",
+    "description": "Secure Shell / Secure FTP",
+    "enabled": true,
+    "category": "file"
+  },
+  "69": {
+    "service": "TFTP",
+    "risk": "high",
+    "description": "Trivial FTP (no auth)",
+    "enabled": true,
+    "category": "file"
+  },
+  "115": {
+    "service": "SFTP",
+    "risk": "low",
+    "description": "Simple FTP",
+    "enabled": true,
+    "category": "file"
+  },
+  "25": {
+    "service": "SMTP",
+    "risk": "medium",
+    "description": "Simple Mail Transfer Protocol",
+    "enabled": true,
+    "category": "email"
+  },
+  "110": {
+    "service": "POP3",
+    "risk": "medium",
+    "description": "Post Office Protocol v3",
+    "enabled": true,
+    "category": "email"
+  },
+  "143": {
+    "service": "IMAP",
+    "risk": "medium",
+    "description": "Internet Message Access Protocol",
+    "enabled": true,
+    "category": "email"
+  },
+  "465": {
+    "service": "SMTPS",
+    "risk": "low",
+    "description": "SMTP Secure",
+    "enabled": true,
+    "category": "email"
+  },
+  "587": {
+    "service": "SMTP Sub",
+    "risk": "medium",
+    "description": "SMTP Submission",
+    "enabled": true,
+    "category": "email"
+  },
+  "993": {
+    "service": "IMAPS",
+    "risk": "low",
+    "description": "IMAP Secure",
+    "enabled": true,
+    "category": "email"
+  },
+  "995": {
+    "service": "POP3S",
+    "risk": "low",
+    "description": "POP3 Secure",
+    "enabled": true,
+    "category": "email"
+  },
+  "23": {
+    "service": "Telnet",
+    "risk": "critical",
+    "description": "Telnet (unencrypted, obsolete)",
+    "enabled": true,
+    "category": "remote"
+  },
+  "3389": {
+    "service": "RDP",
+    "risk": "high",
+    "description": "Remote Desktop Protocol",
+    "enabled": true,
+    "category": "remote"
+  },
+  "5900": {
+    "service": "VNC",
+    "risk": "high",
+    "description": "Virtual Network Computing",
+    "enabled": true,
+    "category": "remote"
+  },
+  "5901": {
+    "service": "VNC-1",
+    "risk": "high",
+    "description": "VNC Display 1",
+    "enabled": true,
+    "category": "remote"
+  },
+  "5902": {
+    "service": "VNC-2",
+    "risk": "high",
+    "description": "VNC Display 2",
+    "enabled": true,
+    "category": "remote"
+  },
+  "1433": {
+    "service": "MS SQL",
+    "risk": "high",
+    "description": "Microsoft SQL Server",
+    "enabled": true,
+    "category": "database"
+  },
+  "1521": {
+    "service": "Oracle",
+    "risk": "high",
+    "description": "Oracle Database",
+    "enabled": true,
+    "category": "database"
+  },
+  "3306": {
+    "service": "MySQL",
+    "risk": "medium",
+    "description": "MySQL Database",
+    "enabled": true,
+    "category": "database"
+  },
+  "5432": {
+    "service": "PostgreSQL",
+    "risk": "medium",
+    "description": "PostgreSQL Database",
+    "enabled": true,
+    "category": "database"
+  },
+  "6379": {
+    "service": "Redis",
+    "risk": "high",
+    "description": "Redis In-Memory Database",
+    "enabled": true,
+    "category": "database"
+  },
+  "27017": {
+    "service": "MongoDB",
+    "risk": "high",
+    "description": "MongoDB Database",
+    "enabled": true,
+    "category": "database"
+  },
+  "9200": {
+    "service": "Elasticsearch",
+    "risk": "high",
+    "description": "Elasticsearch",
+    "enabled": true,
+    "category": "database"
+  },
+  "53": {
+    "service": "DNS",
+    "risk": "medium",
+    "description": "Domain Name System",
+    "enabled": true,
+    "category": "dns"
+  },
+  "67": {
+    "service": "DHCP",
+    "risk": "low",
+    "description": "DHCP Server",
+    "enabled": true,
+    "category": "network"
+  },
+  "68": {
+    "service": "DHCP Client",
+    "risk": "low",
+    "description": "DHCP Client",
+    "enabled": true,
+    "category": "network"
+  },
+  "123": {
+    "service": "NTP",
+    "risk": "low",
+    "description": "Network Time Protocol",
+    "enabled": true,
+    "category": "network"
+  },
+  "161": {
+    "service": "SNMP",
+    "risk": "medium",
+    "description": "Simple Network Management",
+    "enabled": true,
+    "category": "network"
+  },
+  "162": {
+    "service": "SNMP Trap",
+    "risk": "medium",
+    "description": "SNMP Trap",
+    "enabled": true,
+    "category": "network"
+  },
+  "137": {
+    "service": "NetBIOS",
+    "risk": "high",
+    "description": "NetBIOS Name Service",
+    "enabled": true,
+    "category": "sharing"
+  },
+  "138": {
+    "service": "NetBIOS DG",
+    "risk": "high",
+    "description": "NetBIOS Datagram",
+    "enabled": true,
+    "category": "sharing"
+  },
+  "139": {
+    "service": "NetBIOS SS",
+    "risk": "high",
+    "description": "NetBIOS Session",
+    "enabled": true,
+    "category": "sharing"
+  },
+  "445": {
+    "service": "SMB",
+    "risk": "high",
+    "description": "Server Message Block",
+    "enabled": true,
+    "category": "sharing"
+  },
+  "2049": {
+    "service": "NFS",
+    "risk": "high",
+    "description": "Network File System",
+    "enabled": true,
+    "category": "sharing"
+  },
+  "500": {
+    "service": "IKE",
+    "risk": "low",
+    "description": "Internet Key Exchange",
+    "enabled": true,
+    "category": "vpn"
+  },
+  "1194": {
+    "service": "OpenVPN",
+    "risk": "low",
+    "description": "OpenVPN",
+    "enabled": true,
+    "category": "vpn"
+  },
+  "1723": {
+    "service": "PPTP",
+    "risk": "medium",
+    "description": "Point-to-Point Tunneling",
+    "enabled": true,
+    "category": "vpn"
+  },
+  "179": {
+    "service": "BGP",
+    "risk": "high",
+    "description": "Border Gateway Protocol",
+    "enabled": true,
+    "category": "routing"
+  },
+  "389": {
+    "service": "LDAP",
+    "risk": "medium",
+    "description": "Lightweight Directory Access",
+    "enabled": true,
+    "category": "directory"
+  },
+  "636": {
+    "service": "LDAPS",
+    "risk": "low",
+    "description": "LDAP Secure",
+    "enabled": true,
+    "category": "directory"
+  },
+  "88": {
+    "service": "Kerberos",
+    "risk": "low",
+    "description": "Kerberos Authentication",
+    "enabled": true,
+    "category": "auth"
+  },
+  "5222": {
+    "service": "XMPP",
+    "risk": "low",
+    "description": "Jabber/XMPP",
+    "enabled": true,
+    "category": "messaging"
+  },
+  "5269": {
+    "service": "XMPP S2S",
+    "risk": "low",
+    "description": "XMPP Server-to-Server",
+    "enabled": true,
+    "category": "messaging"
+  },
+  "6667": {
+    "service": "IRC",
+    "risk": "medium",
+    "description": "Internet Relay Chat",
+    "enabled": true,
+    "category": "messaging"
+  },
+  "2375": {
+    "service": "Docker",
+    "risk": "critical",
+    "description": "Docker REST API (unencrypted)",
+    "enabled": true,
+    "category": "container"
+  },
+  "2376": {
+    "service": "Docker TLS",
+    "risk": "medium",
+    "description": "Docker REST API (TLS)",
+    "enabled": true,
+    "category": "container"
+  },
+  "6443": {
+    "service": "Kubernetes",
+    "risk": "high",
+    "description": "Kubernetes API Server",
+    "enabled": true,
+    "category": "container"
+  },
+  "9090": {
+    "service": "Prometheus",
+    "risk": "medium",
+    "description": "Prometheus Monitoring",
+    "enabled": true,
+    "category": "monitoring"
+  },
+  "9100": {
+    "service": "Node Exporter",
+    "risk": "medium",
+    "description": "Prometheus Node Exporter",
+    "enabled": true,
+    "category": "monitoring"
+  },
+  "5672": {
+    "service": "RabbitMQ",
+    "risk": "medium",
+    "description": "RabbitMQ AMQP",
+    "enabled": true,
+    "category": "queue"
+  },
+  "15672": {
+    "service": "RabbitMQ Mgmt",
+    "risk": "medium",
+    "description": "RabbitMQ Management",
+    "enabled": true,
+    "category": "queue"
+  },
+  "9092": {
+    "service": "Kafka",
+    "risk": "medium",
+    "description": "Apache Kafka",
+    "enabled": true,
+    "category": "queue"
+  },
+  "25565": {
+    "service": "Minecraft",
+    "risk": "low",
+    "description": "Minecraft Server",
+    "enabled": true,
+    "category": "gaming"
+  },
+  "27015": {
+    "service": "Steam",
+    "risk": "low",
+    "description": "Steam Game Server",
+    "enabled": true,
+    "category": "gaming"
+  },
+  "3128": {
+    "service": "Squid",
+    "risk": "medium",
+    "description": "Squid Proxy",
+    "enabled": true,
+    "category": "proxy"
+  },
+  "8888": {
+    "service": "Proxy Alt",
+    "risk": "medium",
+    "description": "Alternative Proxy",
+    "enabled": true,
+    "category": "proxy"
+  },
+  "4200": {
+    "service": "Angular",
+    "risk": "medium",
+    "description": "Angular Dev Server",
+    "enabled": true,
+    "category": "dev"
+  },
+  "9000": {
+    "service": "SonarQube",
+    "risk": "medium",
+    "description": "SonarQube",
+    "enabled": true,
+    "category": "dev"
+  },
+  "5601": {
+    "service": "Kibana",
+    "risk": "medium",
+    "description": "Kibana Dashboard",
+    "enabled": true,
+    "category": "dev"
+  },
+  "10000": {
+    "service": "Webmin",
+    "risk": "high",
+    "description": "Webmin Admin Panel",
+    "enabled": true,
+    "category": "admin"
+  },
+  "873": {
+    "service": "rsync",
+    "risk": "medium",
+    "description": "rsync File Sync",
+    "enabled": true,
+    "category": "backup"
+  }
+}

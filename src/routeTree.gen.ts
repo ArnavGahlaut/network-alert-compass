@@ -10,33 +10,167 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AssistantRouteImport } from './routes/assistant'
+import { Route as AttendanceRouteImport } from './routes/attendance'
+import { Route as LoginRouteImport } from './routes/login'
+import { Route as OverviewRouteImport } from './routes/overview'
+import { Route as RedTeamRouteImport } from './routes/red-team'
+import { Route as ReportsRouteImport } from './routes/reports'
+import { Route as SettingsRouteImport } from './routes/settings'
+import { Route as BlueTeamPhishingRouteImport } from './routes/blue-team.phishing'
+import { Route as BlueTeamThreatsRouteImport } from './routes/blue-team.threats'
+import { Route as BlueTeamTrafficRouteImport } from './routes/blue-team.traffic'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AssistantRoute = AssistantRouteImport.update({
+  id: '/assistant',
+  path: '/assistant',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AttendanceRoute = AttendanceRouteImport.update({
+  id: '/attendance',
+  path: '/attendance',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LoginRoute = LoginRouteImport.update({
+  id: '/login',
+  path: '/login',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const OverviewRoute = OverviewRouteImport.update({
+  id: '/overview',
+  path: '/overview',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const RedTeamRoute = RedTeamRouteImport.update({
+  id: '/red-team',
+  path: '/red-team',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ReportsRoute = ReportsRouteImport.update({
+  id: '/reports',
+  path: '/reports',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SettingsRoute = SettingsRouteImport.update({
+  id: '/settings',
+  path: '/settings',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BlueTeamPhishingRoute = BlueTeamPhishingRouteImport.update({
+  id: '/blue-team/phishing',
+  path: '/blue-team/phishing',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BlueTeamThreatsRoute = BlueTeamThreatsRouteImport.update({
+  id: '/blue-team/threats',
+  path: '/blue-team/threats',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BlueTeamTrafficRoute = BlueTeamTrafficRouteImport.update({
+  id: '/blue-team/traffic',
+  path: '/blue-team/traffic',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/assistant': typeof AssistantRoute
+  '/attendance': typeof AttendanceRoute
+  '/login': typeof LoginRoute
+  '/overview': typeof OverviewRoute
+  '/red-team': typeof RedTeamRoute
+  '/reports': typeof ReportsRoute
+  '/settings': typeof SettingsRoute
+  '/blue-team/phishing': typeof BlueTeamPhishingRoute
+  '/blue-team/threats': typeof BlueTeamThreatsRoute
+  '/blue-team/traffic': typeof BlueTeamTrafficRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/assistant': typeof AssistantRoute
+  '/attendance': typeof AttendanceRoute
+  '/login': typeof LoginRoute
+  '/overview': typeof OverviewRoute
+  '/red-team': typeof RedTeamRoute
+  '/reports': typeof ReportsRoute
+  '/settings': typeof SettingsRoute
+  '/blue-team/phishing': typeof BlueTeamPhishingRoute
+  '/blue-team/threats': typeof BlueTeamThreatsRoute
+  '/blue-team/traffic': typeof BlueTeamTrafficRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/assistant': typeof AssistantRoute
+  '/attendance': typeof AttendanceRoute
+  '/login': typeof LoginRoute
+  '/overview': typeof OverviewRoute
+  '/red-team': typeof RedTeamRoute
+  '/reports': typeof ReportsRoute
+  '/settings': typeof SettingsRoute
+  '/blue-team/phishing': typeof BlueTeamPhishingRoute
+  '/blue-team/threats': typeof BlueTeamThreatsRoute
+  '/blue-team/traffic': typeof BlueTeamTrafficRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/assistant'
+    | '/attendance'
+    | '/login'
+    | '/overview'
+    | '/red-team'
+    | '/reports'
+    | '/settings'
+    | '/blue-team/phishing'
+    | '/blue-team/threats'
+    | '/blue-team/traffic'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/assistant'
+    | '/attendance'
+    | '/login'
+    | '/overview'
+    | '/red-team'
+    | '/reports'
+    | '/settings'
+    | '/blue-team/phishing'
+    | '/blue-team/threats'
+    | '/blue-team/traffic'
+  id:
+    | '__root__'
+    | '/'
+    | '/assistant'
+    | '/attendance'
+    | '/login'
+    | '/overview'
+    | '/red-team'
+    | '/reports'
+    | '/settings'
+    | '/blue-team/phishing'
+    | '/blue-team/threats'
+    | '/blue-team/traffic'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AssistantRoute: typeof AssistantRoute
+  AttendanceRoute: typeof AttendanceRoute
+  LoginRoute: typeof LoginRoute
+  OverviewRoute: typeof OverviewRoute
+  RedTeamRoute: typeof RedTeamRoute
+  ReportsRoute: typeof ReportsRoute
+  SettingsRoute: typeof SettingsRoute
+  BlueTeamPhishingRoute: typeof BlueTeamPhishingRoute
+  BlueTeamThreatsRoute: typeof BlueTeamThreatsRoute
+  BlueTeamTrafficRoute: typeof BlueTeamTrafficRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +182,91 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/assistant': {
+      id: '/assistant'
+      path: '/assistant'
+      fullPath: '/assistant'
+      preLoaderRoute: typeof AssistantRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/attendance': {
+      id: '/attendance'
+      path: '/attendance'
+      fullPath: '/attendance'
+      preLoaderRoute: typeof AttendanceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/login': {
+      id: '/login'
+      path: '/login'
+      fullPath: '/login'
+      preLoaderRoute: typeof LoginRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/overview': {
+      id: '/overview'
+      path: '/overview'
+      fullPath: '/overview'
+      preLoaderRoute: typeof OverviewRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/red-team': {
+      id: '/red-team'
+      path: '/red-team'
+      fullPath: '/red-team'
+      preLoaderRoute: typeof RedTeamRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/reports': {
+      id: '/reports'
+      path: '/reports'
+      fullPath: '/reports'
+      preLoaderRoute: typeof ReportsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/settings': {
+      id: '/settings'
+      path: '/settings'
+      fullPath: '/settings'
+      preLoaderRoute: typeof SettingsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/blue-team/phishing': {
+      id: '/blue-team/phishing'
+      path: '/blue-team/phishing'
+      fullPath: '/blue-team/phishing'
+      preLoaderRoute: typeof BlueTeamPhishingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/blue-team/threats': {
+      id: '/blue-team/threats'
+      path: '/blue-team/threats'
+      fullPath: '/blue-team/threats'
+      preLoaderRoute: typeof BlueTeamThreatsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/blue-team/traffic': {
+      id: '/blue-team/traffic'
+      path: '/blue-team/traffic'
+      fullPath: '/blue-team/traffic'
+      preLoaderRoute: typeof BlueTeamTrafficRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AssistantRoute: AssistantRoute,
+  AttendanceRoute: AttendanceRoute,
+  LoginRoute: LoginRoute,
+  OverviewRoute: OverviewRoute,
+  RedTeamRoute: RedTeamRoute,
+  ReportsRoute: ReportsRoute,
+  SettingsRoute: SettingsRoute,
+  BlueTeamPhishingRoute: BlueTeamPhishingRoute,
+  BlueTeamThreatsRoute: BlueTeamThreatsRoute,
+  BlueTeamTrafficRoute: BlueTeamTrafficRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
